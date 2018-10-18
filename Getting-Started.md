@@ -9,7 +9,8 @@ Let's get you set up to do **Reproducible Data Science**.
 1. [Install cookiecutter](https://cookiecutter.readthedocs.io/en/latest/installation.html), then use it to install the `pydata_nyc` branch of `cookiecutter-easydata`:
 
 ```
-cookiecutter https://github.com/hackalog/cookiecutter-easydata.git --checkout pydata_nyc
+cookiecutter https://github.com/hackalog/cookiecutter-easydata.git \
+             --checkout pydata_nyc
 ```
 
 2. Configure a new project. Call it **bus_number**:
