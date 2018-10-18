@@ -25,7 +25,7 @@ git branch --merged master # check for any merged branches that can be safely de
 git branch -d {name_of_merged_branch} # delete any unneeded branches
 ```
 
-Now that `master` is up to date, merge whatever happened in `master` into my development branch
+Now that `master` is up to date, you should merge whatever happened in `master` into your development branch:
 ```
 git checkout {my_branch}
 git merge master               # merges master->{my_branch}
