@@ -25,15 +25,15 @@ git branch --merged master # check for any merged branches that can be safely de
 git branch -d {name_of_merged_branch} # delete any unneeded branches
 ```
 
-Merge whatever happened in `master` into my development branch
+Now that `master` is up to date, merge whatever happened in `master` into my development branch
 ```
 git checkout {my_branch}
-git merge master
+git merge master  # merges *from* master
 git push origin {my_branch}
 ```
 
 ## (Github) Life Rules
 1. Always work on a branch: `git checkout -b my_branch_name`
 2. Never push to `master`. Always work on a branch and do a pull request.
-3. If you pushed it **anywhere**, don't `git rebase`. In fact, if you're reading this, don't `git rebase`
-4. Seriously, don't do work on `master`. 
+3. Seriously, don't do work on `master`. 
+4. If you pushed it **anywhere**, don't `git rebase`. In fact, if you're reading this, don't `git rebase`.
