@@ -17,9 +17,10 @@ git merge origin/master # If updates available, update!
 ### Anything fun happening upstream?
 
 ```
+git checkout master
 git fetch upstream          # grab latest changes from upstream repo
 git merge upstream/master   # merge them into local copy of my form
-git push origin             # push latest upstream changes to my forked repo
+git push origin master      # push latest upstream changes to my forked repo
 git branch --merged master # check for any merged branches that can be safely deleted
 git branch -d {name_of_merged_branch} # delete any unneeded branches
 ```
