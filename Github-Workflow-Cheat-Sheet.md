@@ -1,4 +1,3 @@
-## Common Tasks with Github
 Here are some common tasks in git/github
 
 ### Starting the day
@@ -34,7 +33,7 @@ git push origin {my_branch}
 ```
 Now, get to work. 
 
-## (Git) Life Rules
+## (Github) Life Rules
 1. Always work on a branch: `git checkout -b my_branch_name`
 2. Never push to `master`. Always work on a branch and do a pull request.
 3. If you pushed it **anywhere**, don't `git rebase`. In fact, if you're reading this, don't `git rebase`
