@@ -28,8 +28,8 @@ git branch -d {name_of_merged_branch} # delete any unneeded branches
 Now that `master` is up to date, merge whatever happened in `master` into my development branch
 ```
 git checkout {my_branch}
-git merge master  # merges *from* master
-git push origin {my_branch}
+git merge master               # merges master->{my_branch}
+git push origin {my_branch}    # Let Github know about the merge
 ```
 
 ## (Github) Life Rules
