@@ -10,15 +10,12 @@ Let's get you set up to do **Reproducible Data Science**.
 ```
 conda install -c conda-forge cookiecutter
 ```
-
 2. Install the `pydata_nyc` branch of `cookiecutter-easydata`:
-
 ```
 cookiecutter https://github.com/hackalog/cookiecutter-easydata.git \
              --checkout pydata_nyc
 ```
-
-2. Configure a new project. Call it **bus_number**:
+3. Configure a new project. Call it **bus_number**:
 <pre>
 project_name [project_name]: <b>bus_number</b>
 repo_name [bus_number]: <b>↵</b>
@@ -41,8 +38,7 @@ Select python_interpreter:
 2 - python
 Choose from 1, 2 [1]: <b>↵</b>
 </pre>
-
-3. Create your Development Environment
+4. Create your Development Environment
 ```
 cd bus_number
 make create_environment
