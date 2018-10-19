@@ -6,7 +6,12 @@ Let's get you set up to do **Reproducible Data Science**.
 * `make`
 
 ## Getting Started
-1. [Install cookiecutter](https://cookiecutter.readthedocs.io/en/latest/installation.html), then use it to install the `pydata_nyc` branch of `cookiecutter-easydata`:
+1. Install [cookiecutter](https://cookiecutter.readthedocs.io/en/latest/installation.html):
+```
+conda install -c conda-forge cookiecutter
+```
+
+2. Install the `pydata_nyc` branch of `cookiecutter-easydata`:
 
 ```
 cookiecutter https://github.com/hackalog/cookiecutter-easydata.git \
