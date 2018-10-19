@@ -15,6 +15,8 @@ conda install -c conda-forge cookiecutter
 cookiecutter https://github.com/hackalog/cookiecutter-easydata.git \
              --checkout pydata_nyc
 ```
+
+
 3. Configure a new project. Call it **bus_number**:
 <pre>
 project_name [project_name]: <b>bus_number</b>
@@ -48,4 +50,12 @@ git init
 git add .
 git commit -m "initial import from cookiecutter-easydata"
 ```
+If you encounter an error installing `nbdime` or `nbval`, when you `make create_environment`, edit your `bus_number/environment.yml` file by removing the two lines:
+```
+  - nbdime
+  - nbval
+```
+Re-save and pick up from `make cerate_environment`.
+
+
 That's it! You're ready to go
