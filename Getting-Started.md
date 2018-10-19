@@ -45,5 +45,7 @@ make create_environment
 conda activate bus_number         # or `source activate bus_number`
 make requirements
 git init
+git add .
+git commit -m "initial import from cookiecutter-easydata"
 ```
 That's it! You're ready to go
