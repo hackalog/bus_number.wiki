@@ -2,7 +2,7 @@ Here are some common tasks in git/github
 
 ### Starting the day. Where was I? What was I doing?
 ```
-git branch         # check what branch I'm currently on; i.e. {my_branch}
+git branch         # What branch am I currently on? e.g. {my_branch}
 git status         # anything I forgot to commit? If so...
 git commit ...     # Commit work in progress
 ```
