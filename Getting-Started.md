@@ -55,7 +55,7 @@ If you encounter an error installing `nbdime` or `nbval`, when you `make create_
   - nbdime
   - nbval
 ```
-Re-save and pick up from `make cerate_environment`.
+Re-save and pick up from `make create_environment`.
 
 
 That's it! You're ready to go
