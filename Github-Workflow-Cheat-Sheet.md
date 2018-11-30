@@ -9,16 +9,16 @@ git commit ...     # Commit work in progress
 
 ### Didn't I do some work at home last night?
 ```
-git checkout master     # leave whatever branch I was on
-git fetch origin        # Check for something new
-git merge origin/master # If updates available, update!
+git checkout master       # leave whatever branch I was on
+git fetch origin --prune  # Check for something new
+git merge origin/master   # If updates available, update!
 ```
 
 ### Anything fun happening upstream?
 
 ```
 git checkout master
-git fetch upstream          # grab latest changes from upstream repo
+git fetch upstream --prune  # grab latest changes from upstream repo
 git merge upstream/master   # merge them into local copy of my form
 git push origin master      # push latest upstream changes to my forked repo
 git branch --merged master # check for any merged branches that can be safely deleted
