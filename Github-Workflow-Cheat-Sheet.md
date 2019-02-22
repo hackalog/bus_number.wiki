@@ -22,7 +22,7 @@ git fetch upstream --prune  # grab latest changes from upstream repo
 git merge upstream/master   # merge them into local copy of my form
 git push origin master      # push latest upstream changes to my forked repo
 git branch --merged master # check for any merged branches that can be safely deleted
-git branch -d {name_of_merged_branch} # delete any unneeded branches
+git branch -d {name_of_merged_branch} # delete any fully merged branches
 ```
 
 Now that `master` is up to date, you should merge whatever happened in `master` into your development branch:
