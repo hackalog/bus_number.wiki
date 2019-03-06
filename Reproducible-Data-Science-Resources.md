@@ -38,6 +38,19 @@ This article is based loosely on [A quick guide to organizing computational biol
 * The Value of Version Control
    * We include [basic git workflows][git-workflow], and talk about using git from the beginning (**Reproducible Environments**)
 
+### [Building a Repeatable Data Analysis Process with Jupyter Notebooks][repeatable-nb]
+* Directory Structures
+   * the raw/interim/processed data dir is virtually identical what we do.
+* Notebook Structure
+* Operationalizing & Customing This Approach
+   * They also use cookiecutter
+
+### Other Projects
+[resumableds] looks to also be inspired by [cookiecutter-data-science]. Worth a look to see what they are doing.
+
+[resumableds]: https://github.com/systemverwalter/resumableds/
+
+[repeatable-nb]: https://pbpython.com/notebook-process.html
 [comp-bio]: http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424
 [git-workflow]: https://github.com/hackalog/bus_number/wiki/Github-Workflow-Cheat-Sheet
 [luigi]: https://github.com/spotify/luigi
